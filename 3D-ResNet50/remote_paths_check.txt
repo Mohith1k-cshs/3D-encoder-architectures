@@ -1,0 +1,9 @@
+﻿/common/doutlab/preprocessed	EXISTS=False	IS_DIR=False
+/common/doutlab/preprocessed/ispy1	EXISTS=False	IS_DIR=False
+/common/doutlab/preprocessed/ispy2	EXISTS=False	IS_DIR=False
+/common/doutlab/preprocessed/duke	EXISTS=False	IS_DIR=False
+/common/doutlab/Vision3D_models/preprocessed	EXISTS=True	IS_DIR=True
+/common/doutlab/Vision3D_models/preprocessed/ispy1	EXISTS=True	IS_DIR=True
+/common/doutlab/Vision3D_models/preprocessed/ispy2	EXISTS=True	IS_DIR=True
+/common/doutlab/Vision3D_models/preprocessed/duke	EXISTS=True	IS_DIR=True
+EXITCODE:0

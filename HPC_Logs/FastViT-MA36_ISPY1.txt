@@ -1,0 +1,135 @@
+=== Training ISPY-1 3D FastViT-MA36 (HPC GPU, cached tensors) ===
+
+================================================================================
+  FastViTClassifier3D v2: CLASS-BALANCED TRAINING
+================================================================================
+
+  Input:           full min-crop at (1.0, 1.0, 1.0) mm iso (pad_collate_fn per batch)
+  Spacing:         (1.0, 1.0, 1.0) mm iso
+
+================================================================================
+  FOLD 1/5  (train=137, val=35)
+================================================================================
+
+  Computing fold statistics from 137 train patients ...
+  Train: 137 (pCR+=39, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D FastViT-MA36 + head  (46,599,021 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1216-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1787  val_loss=0.1745  val_AUC=0.4400  lr=3.40e-05  (42.0s)
+    Epoch  10/100  train_loss=0.1724  val_loss=0.1729  val_AUC=0.4320  lr=9.87e-05  (26.3s)
+    Epoch  20/100  train_loss=0.1736  val_loss=0.1714  val_AUC=0.4240  lr=9.27e-05  (24.2s)
+    Epoch  30/100  train_loss=0.1730  val_loss=0.1725  val_AUC=0.4400  lr=8.22e-05  (27.0s)
+    Epoch  40/100  train_loss=0.1704  val_loss=0.1756  val_AUC=0.4200  lr=6.85e-05  (28.3s)
+    Epoch  50/100  train_loss=0.1561  val_loss=0.2170  val_AUC=0.4200  lr=5.29e-05  (27.3s)
+    Early stopping at epoch 56 (best=36, AUC=0.5920)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 1 complete: best_epoch=36, outer_AUC std=0.5920  TTA=0.6160
+
+================================================================================
+  FOLD 2/5  (train=137, val=35)
+================================================================================
+
+  Computing fold statistics from 137 train patients ...
+  Train: 137 (pCR+=39, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D FastViT-MA36 + head  (46,599,021 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1216-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1771  val_loss=0.1676  val_AUC=0.4400  lr=3.40e-05  (35.9s)
+    Epoch  10/100  train_loss=0.1728  val_loss=0.1729  val_AUC=0.4160  lr=9.87e-05  (26.7s)
+    Epoch  20/100  train_loss=0.1718  val_loss=0.1757  val_AUC=0.5000  lr=9.27e-05  (28.0s)
+    Epoch  30/100  train_loss=0.1738  val_loss=0.1751  val_AUC=0.4800  lr=8.22e-05  (27.0s)
+    Early stopping at epoch 34 (best=14, AUC=0.5120)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 2 complete: best_epoch=14, outer_AUC std=0.5120  TTA=0.4640
+
+================================================================================
+  FOLD 3/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=40, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D FastViT-MA36 + head  (46,599,021 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1216-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1721  val_loss=0.1676  val_AUC=0.3733  lr=3.40e-05  (36.0s)
+    Epoch  10/100  train_loss=0.1721  val_loss=0.1747  val_AUC=0.4267  lr=9.87e-05  (28.6s)
+    Epoch  20/100  train_loss=0.1724  val_loss=0.1736  val_AUC=0.4711  lr=9.27e-05  (27.6s)
+    Epoch  30/100  train_loss=0.1703  val_loss=0.1792  val_AUC=0.5200  lr=8.22e-05  (26.8s)
+    Epoch  40/100  train_loss=0.1676  val_loss=0.1741  val_AUC=0.5111  lr=6.85e-05  (27.0s)
+    Epoch  50/100  train_loss=0.1700  val_loss=0.1790  val_AUC=0.5200  lr=5.29e-05  (27.3s)
+    Early stopping at epoch 57 (best=37, AUC=0.5333)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 3 complete: best_epoch=37, outer_AUC std=0.5333  TTA=0.5111
+
+================================================================================
+  FOLD 4/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=39, pCR-=99)
+  BalancedSampler: 198 idx/epoch (99 per class)
+  Model: 3D FastViT-MA36 + head  (46,599,021 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1216-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1767  val_loss=0.1747  val_AUC=0.4417  lr=3.40e-05  (34.9s)
+    Epoch  10/100  train_loss=0.1730  val_loss=0.1731  val_AUC=0.4250  lr=9.87e-05  (25.9s)
+    Epoch  20/100  train_loss=0.1729  val_loss=0.1721  val_AUC=0.4708  lr=9.27e-05  (26.8s)
+    Epoch  30/100  train_loss=0.1723  val_loss=0.1723  val_AUC=0.5292  lr=8.22e-05  (26.6s)
+    Epoch  40/100  train_loss=0.1714  val_loss=0.1714  val_AUC=0.6708  lr=6.85e-05  (27.1s)
+    Epoch  50/100  train_loss=0.1705  val_loss=0.1735  val_AUC=0.6292  lr=5.29e-05  (26.9s)
+    Epoch  60/100  train_loss=0.1693  val_loss=0.1578  val_AUC=0.6708  lr=3.70e-05  (25.6s)
+    Early stopping at epoch 65 (best=45, AUC=0.7292)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 4 complete: best_epoch=45, outer_AUC std=0.7292  TTA=0.6958
+
+================================================================================
+  FOLD 5/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=39, pCR-=99)
+  BalancedSampler: 198 idx/epoch (99 per class)
+  Model: 3D FastViT-MA36 + head  (46,599,021 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1216-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1756  val_loss=0.1785  val_AUC=0.3958  lr=3.40e-05  (35.5s)
+    Epoch  10/100  train_loss=0.1729  val_loss=0.1720  val_AUC=0.4083  lr=9.87e-05  (27.2s)
+    Epoch  20/100  train_loss=0.1733  val_loss=0.1737  val_AUC=0.3958  lr=9.27e-05  (26.2s)
+    Epoch  30/100  train_loss=0.1728  val_loss=0.1754  val_AUC=0.4333  lr=8.22e-05  (25.5s)
+    Epoch  40/100  train_loss=0.1664  val_loss=0.1826  val_AUC=0.4750  lr=6.85e-05  (26.0s)
+    Epoch  50/100  train_loss=0.1468  val_loss=0.2208  val_AUC=0.5458  lr=5.29e-05  (25.7s)
+    Epoch  60/100  train_loss=0.1452  val_loss=0.2781  val_AUC=0.5542  lr=3.70e-05  (25.3s)
+    Epoch  70/100  train_loss=0.1329  val_loss=0.3045  val_AUC=0.5333  lr=2.26e-05  (25.6s)
+    Early stopping at epoch 73 (best=53, AUC=0.5708)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 5 complete: best_epoch=53, outer_AUC std=0.5708  TTA=0.5167
+
+================================================================================
+  CROSS-VALIDATION RESULTS  (FastViTClassifier3D v2 — Class-Balanced)
+================================================================================
+  Fold 1: best_val=0.5920  outer_std=0.5920  outer_tta=0.6160
+  Fold 2: best_val=0.5120  outer_std=0.5120  outer_tta=0.4640
+  Fold 3: best_val=0.5333  outer_std=0.5333  outer_tta=0.5111
+  Fold 4: best_val=0.7292  outer_std=0.7292  outer_tta=0.6958
+  Fold 5: best_val=0.5708  outer_std=0.5708  outer_tta=0.5167
+
+  Mean AUC (std): 0.5875 ± 0.0762

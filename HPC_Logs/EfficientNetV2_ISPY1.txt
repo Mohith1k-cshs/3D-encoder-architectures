@@ -1,0 +1,128 @@
+=== Training ISPY-1 EfficientNetV2-S (HPC GPU, cached tensors) ===
+
+================================================================================
+  EffNetV2Classifier v2: 
+================================================================================
+  
+  Input:           full min-crop at (1.0, 1.0, 1.0) mm iso (pad_collate_fn per batch)
+  Spacing:         (1.0, 1.0, 1.0) mm iso
+  
+================================================================================
+  FOLD 1/5  (train=137, val=35)
+================================================================================
+
+  Computing fold statistics from 137 train patients ...
+  Train: 137 (pCR+=39, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D EfficientNetV2-S + head  (36,370,181 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1280-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1743  val_loss=0.1683  val_AUC=0.5000  lr=3.40e-05  (28.8s)
+    Epoch  10/100  train_loss=0.1183  val_loss=0.2272  val_AUC=0.5960  lr=9.87e-05  (13.4s)
+    Epoch  20/100  train_loss=0.1354  val_loss=0.1532  val_AUC=0.5340  lr=9.27e-05  (15.0s)
+    Early stopping at epoch 29 (best=9, AUC=0.7000)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 1 complete: best_epoch=9, outer_AUC std=0.7000  TTA=0.6500
+
+================================================================================
+  FOLD 2/5  (train=137, val=35)
+================================================================================
+
+  Computing fold statistics from 137 train patients ...
+  Train: 137 (pCR+=39, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D EfficientNetV2-S + head  (36,370,181 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1280-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1626  val_loss=0.1727  val_AUC=0.5000  lr=3.40e-05  (11.4s)
+    Epoch  10/100  train_loss=0.1339  val_loss=0.2126  val_AUC=0.4160  lr=9.87e-05  (10.2s)
+    Epoch  20/100  train_loss=0.1362  val_loss=0.6287  val_AUC=0.4640  lr=9.27e-05  (9.7s)
+    Epoch  30/100  train_loss=0.1241  val_loss=0.1569  val_AUC=0.4700  lr=8.22e-05  (11.3s)
+    Epoch  40/100  train_loss=0.1468  val_loss=0.3388  val_AUC=0.4800  lr=6.85e-05  (11.1s)
+    Epoch  50/100  train_loss=0.1055  val_loss=0.2031  val_AUC=0.4520  lr=5.29e-05  (11.4s)
+    Epoch  60/100  train_loss=0.0852  val_loss=0.2521  val_AUC=0.5520  lr=3.70e-05  (10.1s)
+    Early stopping at epoch 65 (best=45, AUC=0.5600)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 2 complete: best_epoch=45, outer_AUC std=0.5600  TTA=0.5640
+
+================================================================================
+  FOLD 3/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=40, pCR-=98)
+  BalancedSampler: 196 idx/epoch (98 per class)
+  Model: 3D EfficientNetV2-S + head  (36,370,181 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1280-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1740  val_loss=0.1754  val_AUC=0.5000  lr=3.40e-05  (15.9s)
+    Epoch  10/100  train_loss=0.1594  val_loss=0.1567  val_AUC=0.6111  lr=9.87e-05  (13.5s)
+    Epoch  20/100  train_loss=0.1404  val_loss=0.1759  val_AUC=0.6178  lr=9.27e-05  (14.6s)
+    Epoch  30/100  train_loss=0.1232  val_loss=0.1832  val_AUC=0.5511  lr=8.22e-05  (13.9s)
+    Early stopping at epoch 38 (best=18, AUC=0.7022)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 3 complete: best_epoch=18, outer_AUC std=0.7022  TTA=0.7067
+
+================================================================================
+  FOLD 4/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=39, pCR-=99)
+  BalancedSampler: 198 idx/epoch (99 per class)
+  Model: 3D EfficientNetV2-S + head  (36,370,181 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1280-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1773  val_loss=0.1691  val_AUC=0.4583  lr=3.40e-05  (12.3s)
+    Epoch  10/100  train_loss=0.1373  val_loss=0.5130  val_AUC=0.5833  lr=9.87e-05  (11.8s)
+    Epoch  20/100  train_loss=0.1380  val_loss=0.2062  val_AUC=0.6250  lr=9.27e-05  (13.0s)
+    Epoch  30/100  train_loss=0.1342  val_loss=0.1644  val_AUC=0.5500  lr=8.22e-05  (12.4s)
+    Epoch  40/100  train_loss=0.1137  val_loss=0.1855  val_AUC=0.5333  lr=6.85e-05  (12.3s)
+    Epoch  50/100  train_loss=0.1110  val_loss=0.1731  val_AUC=0.7229  lr=5.29e-05  (11.4s)
+    Epoch  60/100  train_loss=0.1070  val_loss=0.1708  val_AUC=0.7167  lr=3.70e-05  (13.0s)
+    Early stopping at epoch 63 (best=43, AUC=0.8083)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 4 complete: best_epoch=43, outer_AUC std=0.8083  TTA=0.6917
+
+================================================================================
+  FOLD 5/5  (train=138, val=34)
+================================================================================
+
+  Computing fold statistics from 138 train patients ...
+  Train: 138 (pCR+=39, pCR-=99)
+  BalancedSampler: 198 idx/epoch (99 per class)
+  Model: 3D EfficientNetV2-S + head  (36,370,181 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1280-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1805  val_loss=0.1705  val_AUC=0.5292  lr=3.40e-05  (14.6s)
+    Epoch  10/100  train_loss=0.1341  val_loss=0.5314  val_AUC=0.2896  lr=9.87e-05  (14.1s)
+    Epoch  20/100  train_loss=0.1281  val_loss=0.3679  val_AUC=0.4292  lr=9.27e-05  (13.5s)
+    Early stopping at epoch 23 (best=3, AUC=0.5854)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 5 complete: best_epoch=3, outer_AUC std=0.5854  TTA=0.5813
+
+================================================================================
+  CROSS-VALIDATION RESULTS  (EffNetV2Classifier v2 — Class-Balanced)
+================================================================================
+  Fold 1: best_val=0.7000  outer_std=0.7000  outer_tta=0.6500
+  Fold 2: best_val=0.5600  outer_std=0.5600  outer_tta=0.5640
+  Fold 3: best_val=0.7022  outer_std=0.7022  outer_tta=0.7067
+  Fold 4: best_val=0.8083  outer_std=0.8083  outer_tta=0.6917
+  Fold 5: best_val=0.5854  outer_std=0.5854  outer_tta=0.5813
+
+  Mean AUC (std): 0.6712 ± 0.0898

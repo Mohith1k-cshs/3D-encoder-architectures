@@ -1,0 +1,156 @@
+=== CvT3D GPU HPC Training ===
+Dataset: duke
+Job ID: 4522035
+Node: esplhpc-cp056
+Date: Wed Jun  3 19:43:46 PDT 2026
+CUDA_VISIBLE_DEVICES=0
+
+=== GPU ===
+Wed Jun  3 19:43:47 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.15              Driver Version: 550.54.15      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  |   00000000:88:00.0 Off |                    0 |
+| N/A   26C    P0             56W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== Python environment ===
+/home/kanthamnenm/.conda/envs/ml-gpu/bin/python
+Python 3.10.20
+torch 2.6.0+cu124
+cuda True
+device_count 1
+gpu NVIDIA A100 80GB PCIe
+
+=== Installing/verifying Python dependencies ===
+monai 1.5.2
+nibabel 5.4.2
+pandas 2.3.3
+sklearn 1.7.2
+scipy 1.15.3
+timm 1.0.27
+einops 0.8.2
+torch 2.6.0+cu124 cuda True
+
+=== Starting CvT3D training ===
+  Cache: 276 .pt files in /common/doutlab/Vision3D_models/preprocessed/duke
+  Cache channel check passed: IN_CHANNELS=4
+  Unified training profile: /common/doutlab/Vision3D_models/shared_training_profile.json
+  Output: /common/doutlab/Vision3D_models/Swin-Transformer/outputs_hpc_gpu_cvt3d_duke
+
+=== Training CvT3D on Duke (HPC GPU) ===
+Device: cuda
+Unified training profile: /common/doutlab/Vision3D_models/shared_training_profile.json
+Found 276 preprocessed samples
+Class distribution: pCR+=62, pCR-=214
+
+############################################################
+FOLD 1/5
+Train=220  Val=56
+Train pCR+=49  Val pCR+=13
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.376065e-01  val_loss=8.022199e-02  val_auc=0.4222
+Epoch   5/100  train_loss=9.603803e-02  val_loss=1.009957e-01  val_auc=0.3587
+Epoch  10/100  train_loss=8.918773e-02  val_loss=8.606829e-02  val_auc=0.4177
+Epoch  15/100  train_loss=9.000439e-02  val_loss=8.455985e-02  val_auc=0.4919
+Epoch  20/100  train_loss=8.510379e-02  val_loss=8.678327e-02  val_auc=0.4615
+Early stopping at epoch 22
+Fold 1 final AUC: 0.6467
+
+############################################################
+FOLD 2/5
+Train=221  Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.114732e-01  val_loss=1.003407e-01  val_auc=0.5213
+Epoch   5/100  train_loss=1.072530e-01  val_loss=8.852095e-02  val_auc=0.4167
+Epoch  10/100  train_loss=9.455814e-02  val_loss=8.455256e-02  val_auc=0.5329
+Epoch  15/100  train_loss=8.818694e-02  val_loss=8.050204e-02  val_auc=0.5591
+Epoch  20/100  train_loss=8.788977e-02  val_loss=1.044656e-01  val_auc=0.3866
+Epoch  25/100  train_loss=8.818373e-02  val_loss=8.262718e-02  val_auc=0.5891
+Epoch  30/100  train_loss=8.595034e-02  val_loss=9.139182e-02  val_auc=0.4283
+Epoch  35/100  train_loss=8.620872e-02  val_loss=8.130438e-02  val_auc=0.5766
+Epoch  40/100  train_loss=8.159447e-02  val_loss=9.505504e-02  val_auc=0.5087
+Epoch  45/100  train_loss=8.426447e-02  val_loss=9.365789e-02  val_auc=0.4457
+Epoch  50/100  train_loss=7.935573e-02  val_loss=9.154386e-02  val_auc=0.5397
+Early stopping at epoch 51
+Fold 2 final AUC: 0.6221
+
+############################################################
+FOLD 3/5
+Train=221  Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.275914e-01  val_loss=1.010764e-01  val_auc=0.6783
+Epoch   5/100  train_loss=1.031171e-01  val_loss=7.409002e-02  val_auc=0.4312
+Epoch  10/100  train_loss=9.297214e-02  val_loss=8.692627e-02  val_auc=0.5901
+Epoch  15/100  train_loss=8.744524e-02  val_loss=8.027455e-02  val_auc=0.5300
+Epoch  20/100  train_loss=8.927715e-02  val_loss=1.050326e-01  val_auc=0.4787
+Early stopping at epoch 22
+Fold 3 final AUC: 0.6802
+
+############################################################
+FOLD 4/5
+Train=221  Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.102360e-01  val_loss=8.420299e-02  val_auc=0.4680
+Epoch   5/100  train_loss=9.617024e-02  val_loss=1.044733e-01  val_auc=0.4864
+Epoch  10/100  train_loss=9.593560e-02  val_loss=8.006259e-02  val_auc=0.5194
+Epoch  15/100  train_loss=9.181349e-02  val_loss=7.896396e-02  val_auc=0.5407
+Epoch  20/100  train_loss=9.000085e-02  val_loss=9.955611e-02  val_auc=0.4913
+Epoch  25/100  train_loss=8.535498e-02  val_loss=9.764293e-02  val_auc=0.5029
+Epoch  30/100  train_loss=8.506482e-02  val_loss=8.955966e-02  val_auc=0.4893
+Epoch  35/100  train_loss=8.384891e-02  val_loss=8.907915e-02  val_auc=0.6027
+Epoch  40/100  train_loss=8.777530e-02  val_loss=1.008612e-01  val_auc=0.5252
+Epoch  45/100  train_loss=8.110427e-02  val_loss=9.435147e-02  val_auc=0.5010
+Epoch  50/100  train_loss=8.109548e-02  val_loss=9.091797e-02  val_auc=0.4612
+Epoch  55/100  train_loss=8.666240e-02  val_loss=1.028087e-01  val_auc=0.4264
+Early stopping at epoch 55
+Fold 4 final AUC: 0.6027
+
+############################################################
+FOLD 5/5
+Train=221  Val=55
+Train pCR+=49  Val pCR+=13
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.412016e-01  val_loss=9.340376e-02  val_auc=0.4304
+Epoch   5/100  train_loss=9.433545e-02  val_loss=8.643244e-02  val_auc=0.4414
+Epoch  10/100  train_loss=9.382481e-02  val_loss=1.092751e-01  val_auc=0.4249
+Epoch  15/100  train_loss=9.085360e-02  val_loss=8.647794e-02  val_auc=0.4359
+Epoch  20/100  train_loss=8.789925e-02  val_loss=8.446045e-02  val_auc=0.3123
+Early stopping at epoch 23
+Fold 5 final AUC: 0.5247
+
+============================================================
+CvT3D CROSS-VALIDATION RESULTS
+============================================================
+Fold 1: AUC=0.6467 (best=0.6467)
+Fold 2: AUC=0.6221 (best=0.6221)
+Fold 3: AUC=0.6802 (best=0.6802)
+Fold 4: AUC=0.6027 (best=0.6027)
+Fold 5: AUC=0.5247 (best=0.5247)
+Mean AUC: 0.6153 ± 0.0522
+OOF AUC: 0.5892
+Bootstrap 95% CI: [0.5068, 0.6677]
+Permutation p-value: 0.0190
+Results saved to: /common/doutlab/Vision3D_models/Swin-Transformer/outputs_hpc_gpu_cvt3d_duke/cvt3d_results.json
+=== Done: Wed Jun  3 20:23:22 PDT 2026 ===

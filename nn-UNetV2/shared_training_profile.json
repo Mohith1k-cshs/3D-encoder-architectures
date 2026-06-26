@@ -1,0 +1,10 @@
+{
+  "profile_name": "nnunetv2_override_profile",
+  "max_epochs": 1000,
+  "early_stopping": {
+    "patience": 50,
+    "monitor": "val_auc",
+    "mode": "max",
+    "restore_best_weights": true
+  }
+}

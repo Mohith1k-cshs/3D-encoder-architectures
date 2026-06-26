@@ -1,0 +1,90 @@
+=== Starting MambaVision-T 3D Training ===
+Dataset: duke
+############################################################
+FOLD 1/5
+Train=220 Val=56
+Train pCR+=49  Val pCR+=13
+############################################################
+Model params: total=39,046,401 trainable=39,046,401
+  Epoch   1/100  train_loss=8.664354e-02 val_loss=1.005135e-01 val_AUC=0.3784
+  Epoch   5/100  train_loss=8.665500e-02 val_loss=9.317398e-02 val_AUC=0.4007
+  Epoch  10/100  train_loss=8.665665e-02 val_loss=9.579577e-02 val_AUC=0.3909
+  Epoch  15/100  train_loss=8.664963e-02 val_loss=9.585735e-02 val_AUC=0.3837
+  Epoch  20/100  train_loss=8.664839e-02 val_loss=9.323393e-02 val_AUC=0.3953
+  Epoch  25/100  train_loss=8.665009e-02 val_loss=8.882468e-02 val_AUC=0.4132
+  Epoch  30/100  train_loss=8.665257e-02 val_loss=9.047971e-02 val_AUC=0.4079
+  Early stopping at epoch 32
+Fold 1 Final AUC: 0.4213
+
+############################################################
+FOLD 2/5
+Train=221 Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: total=39,046,401 trainable=39,046,401
+  Epoch   1/100  train_loss=8.664355e-02 val_loss=8.681086e-02 val_AUC=0.6008
+  Epoch   5/100  train_loss=8.666035e-02 val_loss=8.605014e-02 val_AUC=0.6085
+  Epoch  10/100  train_loss=8.665085e-02 val_loss=8.649847e-02 val_AUC=0.5940
+  Epoch  15/100  train_loss=8.665881e-02 val_loss=8.679976e-02 val_AUC=0.5988
+  Epoch  20/100  train_loss=8.664801e-02 val_loss=8.783236e-02 val_AUC=0.5707
+  Epoch  25/100  train_loss=8.667658e-02 val_loss=9.119207e-02 val_AUC=0.5630
+  Early stopping at epoch 26
+Fold 2 Final AUC: 0.6124
+
+############################################################
+FOLD 3/5
+Train=221 Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: total=39,046,401 trainable=39,046,401
+  Epoch   1/100  train_loss=8.664353e-02 val_loss=8.437833e-02 val_AUC=0.6386
+  Epoch   5/100  train_loss=8.665002e-02 val_loss=8.707164e-02 val_AUC=0.6250
+  Epoch  10/100  train_loss=8.665786e-02 val_loss=8.821134e-02 val_AUC=0.6754
+  Epoch  15/100  train_loss=8.667547e-02 val_loss=8.802823e-02 val_AUC=0.6405
+  Epoch  20/100  train_loss=8.665546e-02 val_loss=8.499589e-02 val_AUC=0.6405
+  Epoch  25/100  train_loss=8.666208e-02 val_loss=8.529719e-02 val_AUC=0.6318
+  Epoch  30/100  train_loss=8.664799e-02 val_loss=8.607622e-02 val_AUC=0.6366
+  Early stopping at epoch 30
+Fold 3 Final AUC: 0.6754
+
+############################################################
+FOLD 4/5
+Train=221 Val=55
+Train pCR+=50  Val pCR+=12
+############################################################
+Model params: total=39,046,401 trainable=39,046,401
+  Epoch   1/100  train_loss=8.664356e-02 val_loss=8.254395e-02 val_AUC=0.6492
+  Epoch   5/100  train_loss=8.665832e-02 val_loss=8.523892e-02 val_AUC=0.6647
+  Epoch  10/100  train_loss=8.665432e-02 val_loss=8.408203e-02 val_AUC=0.6550
+  Epoch  15/100  train_loss=8.665692e-02 val_loss=8.570890e-02 val_AUC=0.6463
+  Epoch  20/100  train_loss=8.665546e-02 val_loss=8.409979e-02 val_AUC=0.6366
+  Epoch  25/100  train_loss=8.664635e-02 val_loss=8.454368e-02 val_AUC=0.6269
+  Epoch  30/100  train_loss=8.664838e-02 val_loss=8.505526e-02 val_AUC=0.5872
+  Epoch  35/100  train_loss=8.665518e-02 val_loss=8.636031e-02 val_AUC=0.5959
+  Early stopping at epoch 38
+Fold 4 Final AUC: 0.6696
+
+############################################################
+FOLD 5/5
+Train=221 Val=55
+Train pCR+=49  Val pCR+=13
+############################################################
+Model params: total=39,046,401 trainable=39,046,401
+  Epoch   1/100  train_loss=8.664358e-02 val_loss=9.380049e-02 val_AUC=0.4945
+  Epoch   5/100  train_loss=8.665470e-02 val_loss=9.417614e-02 val_AUC=0.4844
+  Epoch  10/100  train_loss=8.665579e-02 val_loss=9.139127e-02 val_AUC=0.4844
+  Epoch  15/100  train_loss=8.665885e-02 val_loss=8.906361e-02 val_AUC=0.4982
+  Epoch  20/100  train_loss=8.664875e-02 val_loss=9.152943e-02 val_AUC=0.5018
+  Epoch  25/100  train_loss=8.665515e-02 val_loss=9.131470e-02 val_AUC=0.5220
+  Epoch  30/100  train_loss=8.665723e-02 val_loss=8.714655e-02 val_AUC=0.5366
+  Epoch  35/100  train_loss=8.665714e-02 val_loss=8.921176e-02 val_AUC=0.5229
+  Epoch  40/100  train_loss=8.665239e-02 val_loss=8.673651e-02 val_AUC=0.5165
+  Epoch  45/100  train_loss=8.665585e-02 val_loss=8.858421e-02 val_AUC=0.5275
+  Epoch  50/100  train_loss=8.664822e-02 val_loss=8.954412e-02 val_AUC=0.5266
+  Epoch  55/100  train_loss=8.664795e-02 val_loss=8.878063e-02 val_AUC=0.5201
+  Epoch  60/100  train_loss=8.664241e-02 val_loss=8.685081e-02 val_AUC=0.5165
+  Early stopping at epoch 61
+Fold 5 Final AUC: 0.5375
+
+============================================================
+Mean AUC: 0.5832 ± 0.0950

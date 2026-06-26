@@ -1,0 +1,124 @@
+=== Training Duke ResNet50 (HPC GPU, cached tensors) ===
+  Unified training profile: /common/doutlab/Vision3D_models/shared_training_profile.json
+
+================================================================================
+  ResNet50Classifier v2: CLASS-BALANCED TRAINING
+================================================================================
+
+  Input:           full min-crop at (1.0, 1.0, 1.0) mm iso (pad_collate_fn per batch)
+  Spacing:         (1.0, 1.0, 1.0) mm iso
+
+================================================================================
+  FOLD 1/5  (train=220, val=56)
+================================================================================
+
+  Computing fold statistics from 220 train patients ...
+  Train: 220 (pCR+=49, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D ResNet50 + head  (47,274,369 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 2048-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.2006  val_loss=0.1565  val_AUC=0.5313  lr=3.40e-05  (59.5s)
+    Epoch  10/100  train_loss=0.1839  val_loss=0.1707  val_AUC=0.4293  lr=9.87e-05  (51.0s)
+    Epoch  20/100  train_loss=0.1662  val_loss=0.2068  val_AUC=0.4535  lr=9.27e-05  (56.2s)
+    Epoch  30/100  train_loss=0.1526  val_loss=0.1528  val_AUC=0.6530  lr=8.22e-05  (54.1s)
+    Epoch  40/100  train_loss=0.1007  val_loss=0.2584  val_AUC=0.6208  lr=6.85e-05  (58.4s)
+    Early stopping at epoch 49 (best=29, AUC=0.6807)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 1 complete: best_epoch=29, outer_AUC std=0.6807  TTA=0.6637
+
+================================================================================
+  FOLD 2/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D ResNet50 + head  (47,274,369 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 2048-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1958  val_loss=0.1751  val_AUC=0.3934  lr=3.40e-05  (54.5s)
+    Epoch  10/100  train_loss=0.1819  val_loss=0.1824  val_AUC=0.4700  lr=9.87e-05  (57.4s)
+    Epoch  20/100  train_loss=0.1784  val_loss=0.1793  val_AUC=0.5669  lr=9.27e-05  (56.1s)
+    Epoch  30/100  train_loss=0.1738  val_loss=0.2991  val_AUC=0.5329  lr=8.22e-05  (58.9s)
+    Early stopping at epoch 35 (best=15, AUC=0.6880)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 2 complete: best_epoch=15, outer_AUC std=0.6880  TTA=0.6715
+
+================================================================================
+  FOLD 3/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D ResNet50 + head  (47,274,369 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 2048-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.2212  val_loss=0.1662  val_AUC=0.4244  lr=3.40e-05  (59.4s)
+    Epoch  10/100  train_loss=0.1789  val_loss=0.1681  val_AUC=0.5116  lr=9.87e-05  (56.0s)
+    Epoch  20/100  train_loss=0.1720  val_loss=0.1807  val_AUC=0.4690  lr=9.27e-05  (56.7s)
+    Early stopping at epoch 26 (best=6, AUC=0.5436)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 3 complete: best_epoch=6, outer_AUC std=0.5436  TTA=0.5465
+
+================================================================================
+  FOLD 4/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D ResNet50 + head  (47,274,369 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 2048-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1995  val_loss=0.1938  val_AUC=0.2839  lr=3.40e-05  (53.4s)
+    Epoch  10/100  train_loss=0.1759  val_loss=0.1787  val_AUC=0.5329  lr=9.87e-05  (56.0s)
+    Epoch  20/100  train_loss=0.1671  val_loss=0.1704  val_AUC=0.4758  lr=9.27e-05  (54.5s)
+    Epoch  30/100  train_loss=0.1571  val_loss=0.2541  val_AUC=0.3857  lr=8.22e-05  (58.1s)
+    Early stopping at epoch 37 (best=17, AUC=0.6938)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 4 complete: best_epoch=17, outer_AUC std=0.6938  TTA=0.6928
+
+================================================================================
+  FOLD 5/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=49, pCR-=172)
+  BalancedSampler: 344 idx/epoch (172 per class)
+  Model: 3D ResNet50 + head  (47,274,369 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 2048-d
+  Device: cuda
+  Focal (sampler-balanced): a_pos=1.0000  a_neg=1.0000  g=2.0
+    Epoch   1/100  train_loss=0.1952  val_loss=0.1649  val_AUC=0.5641  lr=3.40e-05  (57.2s)
+    Epoch  10/100  train_loss=0.1868  val_loss=0.1693  val_AUC=0.4038  lr=9.87e-05  (59.5s)
+    Epoch  20/100  train_loss=0.1778  val_loss=0.2219  val_AUC=0.3608  lr=9.27e-05  (56.0s)
+    Early stopping at epoch 26 (best=6, AUC=0.5962)
+  Running TTA evaluation (8x flip ensemble) ...
+
+  Fold 5 complete: best_epoch=6, outer_AUC std=0.5962  TTA=0.6016
+
+================================================================================
+  CROSS-VALIDATION RESULTS  (ResNet50Classifier v2 — Class-Balanced)
+================================================================================
+  Fold 1: best_val=0.6807  outer_std=0.6807  outer_tta=0.6637
+  Fold 2: best_val=0.6880  outer_std=0.6880  outer_tta=0.6715
+  Fold 3: best_val=0.5436  outer_std=0.5436  outer_tta=0.5465
+  Fold 4: best_val=0.6938  outer_std=0.6938  outer_tta=0.6928
+  Fold 5: best_val=0.5962  outer_std=0.5962  outer_tta=0.6016
+
+  Mean AUC (std): 0.6404 ± 0.0601

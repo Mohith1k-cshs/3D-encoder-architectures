@@ -1,0 +1,281 @@
+=== Training Duke DenseNet121 (HPC GPU, cached tensors) ===
+ 
+================================================================================
+  DenseNet121Classifier: CLASS-BALANCED TRAINING
+================================================================================
+
+  Input:           full min-crop at (1.0, 1.0, 1.0) mm iso (pad_collate_fn per batch)
+  Spacing:         (1.0, 1.0, 1.0) mm iso
+
+================================================================================
+  FOLD 1/5  (train=220, val=56)
+================================================================================
+
+  Computing fold statistics from 220 train patients ...
+  Train: 220 (pCR+=49, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D DenseNet121 + head  (11,571,137 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1024-d
+  Device: cuda
+  Loss: ClassBalancedFocalLoss (γ=2, β=0.9999, no α weighting)
+  Epoch 1/100: train_loss=0.1720  val_loss=0.1547  val_AUC=0.6261  lr=4.00e-05  (151.3s)
+  ★ New best AUC: 0.6261 (epoch 1)
+  Epoch 2/100: train_loss=0.1537  val_loss=0.1608  val_AUC=0.5894  lr=7.00e-05  (48.1s)
+  Epoch 3/100: train_loss=0.1389  val_loss=0.1896  val_AUC=0.5886  lr=1.00e-04  (44.5s)
+  Epoch 4/100: train_loss=0.1298  val_loss=0.2561  val_AUC=0.5760  lr=1.00e-04  (45.6s)
+  Epoch 5/100: train_loss=0.1401  val_loss=0.1660  val_AUC=0.4660  lr=9.99e-05  (39.5s)
+  Epoch 6/100: train_loss=0.1159  val_loss=0.2362  val_AUC=0.5134  lr=9.98e-05  (35.9s)
+  Epoch 7/100: train_loss=0.1184  val_loss=0.2322  val_AUC=0.5349  lr=9.96e-05  (40.0s)
+  Epoch 8/100: train_loss=0.1138  val_loss=0.3672  val_AUC=0.5376  lr=9.94e-05  (40.8s)
+  Epoch 9/100: train_loss=0.1212  val_loss=0.5701  val_AUC=0.5206  lr=9.91e-05  (41.2s)
+  Epoch 10/100: train_loss=0.1158  val_loss=0.2076  val_AUC=0.4991  lr=9.87e-05  (51.7s)
+  Epoch 11/100: train_loss=0.0951  val_loss=0.3765  val_AUC=0.5367  lr=9.83e-05  (49.2s)
+  Epoch 12/100: train_loss=0.1053  val_loss=0.4273  val_AUC=0.5599  lr=9.79e-05  (50.4s)
+  Epoch 13/100: train_loss=0.0916  val_loss=0.4134  val_AUC=0.4919  lr=9.74e-05  (52.4s)
+  Epoch 14/100: train_loss=0.0989  val_loss=0.6762  val_AUC=0.5939  lr=9.69e-05  (49.3s)
+  Epoch 15/100: train_loss=0.1087  val_loss=0.2899  val_AUC=0.5027  lr=9.63e-05  (50.6s)
+  Epoch 16/100: train_loss=0.0918  val_loss=0.6433  val_AUC=0.4338  lr=9.57e-05  (43.2s)
+  Epoch 17/100: train_loss=0.0987  val_loss=0.5127  val_AUC=0.5188  lr=9.50e-05  (42.7s)
+  Epoch 18/100: train_loss=0.0996  val_loss=0.3789  val_AUC=0.4902  lr=9.43e-05  (45.4s)
+  Epoch 19/100: train_loss=0.1021  val_loss=0.7048  val_AUC=0.5286  lr=9.35e-05  (42.1s)
+  Epoch 20/100: train_loss=0.0938  val_loss=0.5921  val_AUC=0.5134  lr=9.27e-05  (49.6s)
+  Epoch 21/100: train_loss=0.0946  val_loss=0.3902  val_AUC=0.5116  lr=9.18e-05  (43.9s)
+  Early stop at epoch 21 (no improvement for 20 epochs)
+
+  Best model: epoch 1, AUC=0.6261
+  Outer-val AUC (std): 0.6261
+  Outer-val AUC (TTA): 0.6476
+
+  Fold 1 complete: best_epoch=1, outer_AUC std=0.6261  TTA=0.6476
+
+================================================================================
+  FOLD 2/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D DenseNet121 + head  (11,571,137 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1024-d
+  Device: cuda
+  Loss: ClassBalancedFocalLoss (γ=2, β=0.9999, no α weighting)
+  Epoch 1/100: train_loss=0.1734  val_loss=0.1418  val_AUC=0.6202  lr=4.00e-05  (48.5s)
+  ★ New best AUC: 0.6202 (epoch 1)
+  Epoch 2/100: train_loss=0.1550  val_loss=0.1570  val_AUC=0.6492  lr=7.00e-05  (42.4s)
+  ★ New best AUC: 0.6492 (epoch 2)
+  Epoch 3/100: train_loss=0.1303  val_loss=0.1826  val_AUC=0.6260  lr=1.00e-04  (36.8s)
+  Epoch 4/100: train_loss=0.1337  val_loss=0.1550  val_AUC=0.5329  lr=1.00e-04  (39.7s)
+  Epoch 5/100: train_loss=0.1253  val_loss=0.2184  val_AUC=0.4690  lr=9.99e-05  (39.5s)
+  Epoch 6/100: train_loss=0.1169  val_loss=0.2804  val_AUC=0.5426  lr=9.98e-05  (36.9s)
+  Epoch 7/100: train_loss=0.1237  val_loss=0.1718  val_AUC=0.6143  lr=9.96e-05  (37.2s)
+  Epoch 8/100: train_loss=0.1051  val_loss=0.2745  val_AUC=0.5359  lr=9.94e-05  (39.2s)
+  Epoch 9/100: train_loss=0.1069  val_loss=0.3174  val_AUC=0.5930  lr=9.91e-05  (44.5s)
+  Epoch 10/100: train_loss=0.0972  val_loss=0.2553  val_AUC=0.4845  lr=9.87e-05  (37.9s)
+  Epoch 11/100: train_loss=0.0980  val_loss=0.3148  val_AUC=0.5097  lr=9.83e-05  (37.1s)
+  Epoch 12/100: train_loss=0.0929  val_loss=0.4394  val_AUC=0.4554  lr=9.79e-05  (43.5s)
+  Epoch 13/100: train_loss=0.1096  val_loss=0.3327  val_AUC=0.5233  lr=9.74e-05  (38.8s)
+  Epoch 14/100: train_loss=0.1051  val_loss=0.3797  val_AUC=0.5523  lr=9.69e-05  (38.8s)
+  Epoch 15/100: train_loss=0.1004  val_loss=0.4563  val_AUC=0.5039  lr=9.63e-05  (39.3s)
+  Epoch 16/100: train_loss=0.0822  val_loss=0.3042  val_AUC=0.5698  lr=9.57e-05  (37.9s)
+  Epoch 17/100: train_loss=0.1075  val_loss=0.5381  val_AUC=0.5213  lr=9.50e-05  (41.5s)
+  Epoch 18/100: train_loss=0.1103  val_loss=0.2318  val_AUC=0.5233  lr=9.43e-05  (39.5s)
+  Epoch 19/100: train_loss=0.0835  val_loss=0.5497  val_AUC=0.4826  lr=9.35e-05  (38.8s)
+  Epoch 20/100: train_loss=0.0800  val_loss=0.4700  val_AUC=0.5000  lr=9.27e-05  (39.6s)
+  Epoch 21/100: train_loss=0.0814  val_loss=0.3810  val_AUC=0.5078  lr=9.18e-05  (44.6s)
+  Epoch 22/100: train_loss=0.0940  val_loss=0.4975  val_AUC=0.4612  lr=9.09e-05  (41.1s)
+  Early stop at epoch 22 (no improvement for 20 epochs)
+
+  Best model: epoch 2, AUC=0.6492
+  Outer-val AUC (std): 0.6492
+  Outer-val AUC (TTA): 0.6550
+
+  Fold 2 complete: best_epoch=2, outer_AUC std=0.6492  TTA=0.6550
+
+================================================================================
+  FOLD 3/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D DenseNet121 + head  (11,571,137 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1024-d
+  Device: cuda
+  Loss: ClassBalancedFocalLoss (γ=2, β=0.9999, no α weighting)
+  Epoch 1/100: train_loss=0.1676  val_loss=0.1466  val_AUC=0.4971  lr=4.00e-05  (53.9s)
+  ★ New best AUC: 0.4971 (epoch 1)
+  Epoch 2/100: train_loss=0.1505  val_loss=0.1983  val_AUC=0.4981  lr=7.00e-05  (51.5s)
+  ★ New best AUC: 0.4981 (epoch 2)
+  Epoch 3/100: train_loss=0.1404  val_loss=0.1689  val_AUC=0.4903  lr=1.00e-04  (49.3s)
+  Epoch 4/100: train_loss=0.1227  val_loss=0.1979  val_AUC=0.4903  lr=1.00e-04  (49.4s)
+  Epoch 5/100: train_loss=0.1244  val_loss=0.2396  val_AUC=0.5039  lr=9.99e-05  (49.3s)
+  ★ New best AUC: 0.5039 (epoch 5)
+  Epoch 6/100: train_loss=0.1285  val_loss=0.1812  val_AUC=0.4680  lr=9.98e-05  (49.4s)
+  Epoch 7/100: train_loss=0.1136  val_loss=0.1799  val_AUC=0.5116  lr=9.96e-05  (57.2s)
+  ★ New best AUC: 0.5116 (epoch 7)
+  Epoch 8/100: train_loss=0.1219  val_loss=0.2123  val_AUC=0.4874  lr=9.94e-05  (52.1s)
+  Epoch 9/100: train_loss=0.0955  val_loss=0.2911  val_AUC=0.5194  lr=9.91e-05  (52.6s)
+  ★ New best AUC: 0.5194 (epoch 9)
+  Epoch 10/100: train_loss=0.1153  val_loss=0.3151  val_AUC=0.4971  lr=9.87e-05  (54.8s)
+  Epoch 11/100: train_loss=0.1123  val_loss=0.2208  val_AUC=0.4593  lr=9.83e-05  (50.2s)
+  Epoch 12/100: train_loss=0.1072  val_loss=0.1936  val_AUC=0.5058  lr=9.79e-05  (53.8s)
+  Epoch 13/100: train_loss=0.1132  val_loss=0.2506  val_AUC=0.4709  lr=9.74e-05  (52.7s)
+  Epoch 14/100: train_loss=0.1121  val_loss=0.2441  val_AUC=0.4922  lr=9.69e-05  (49.0s)
+  Epoch 15/100: train_loss=0.0962  val_loss=0.2298  val_AUC=0.5271  lr=9.63e-05  (47.3s)
+  ★ New best AUC: 0.5271 (epoch 15)
+  Epoch 16/100: train_loss=0.0941  val_loss=0.3502  val_AUC=0.4457  lr=9.57e-05  (52.6s)
+  Epoch 17/100: train_loss=0.1081  val_loss=0.2089  val_AUC=0.4922  lr=9.50e-05  (61.9s)
+  Epoch 18/100: train_loss=0.0854  val_loss=0.3043  val_AUC=0.5058  lr=9.43e-05  (50.0s)
+  Epoch 19/100: train_loss=0.1140  val_loss=0.1976  val_AUC=0.5310  lr=9.35e-05  (62.7s)
+  ★ New best AUC: 0.5310 (epoch 19)
+  Epoch 20/100: train_loss=0.0887  val_loss=0.2570  val_AUC=0.5640  lr=9.27e-05  (58.7s)
+  ★ New best AUC: 0.5640 (epoch 20)
+  Epoch 21/100: train_loss=0.0905  val_loss=0.2726  val_AUC=0.5640  lr=9.18e-05  (51.7s)
+  Epoch 22/100: train_loss=0.0997  val_loss=0.2311  val_AUC=0.5368  lr=9.09e-05  (59.2s)
+  Epoch 23/100: train_loss=0.0836  val_loss=0.3176  val_AUC=0.4952  lr=9.00e-05  (49.1s)
+  Epoch 24/100: train_loss=0.0926  val_loss=0.4572  val_AUC=0.4554  lr=8.90e-05  (62.6s)
+  Epoch 25/100: train_loss=0.0922  val_loss=0.2115  val_AUC=0.4651  lr=8.80e-05  (53.4s)
+  Epoch 26/100: train_loss=0.0820  val_loss=0.2504  val_AUC=0.4787  lr=8.69e-05  (51.7s)
+  Epoch 27/100: train_loss=0.0804  val_loss=0.2369  val_AUC=0.3605  lr=8.58e-05  (53.3s)
+  Epoch 28/100: train_loss=0.0871  val_loss=0.2639  val_AUC=0.4893  lr=8.46e-05  (54.9s)
+  Epoch 29/100: train_loss=0.0669  val_loss=0.2934  val_AUC=0.4089  lr=8.35e-05  (54.6s)
+  Epoch 30/100: train_loss=0.0874  val_loss=0.2973  val_AUC=0.4826  lr=8.22e-05  (49.7s)
+  Epoch 31/100: train_loss=0.0816  val_loss=0.3234  val_AUC=0.4845  lr=8.10e-05  (57.6s)
+  Epoch 32/100: train_loss=0.0917  val_loss=0.2449  val_AUC=0.4709  lr=7.97e-05  (49.5s)
+  Epoch 33/100: train_loss=0.0822  val_loss=0.3276  val_AUC=0.4128  lr=7.84e-05  (53.8s)
+  Epoch 34/100: train_loss=0.0882  val_loss=0.2482  val_AUC=0.3944  lr=7.71e-05  (59.7s)
+  Epoch 35/100: train_loss=0.0869  val_loss=0.3380  val_AUC=0.4632  lr=7.57e-05  (53.4s)
+  Epoch 36/100: train_loss=0.0742  val_loss=0.3667  val_AUC=0.4864  lr=7.43e-05  (59.2s)
+  Epoch 37/100: train_loss=0.0815  val_loss=0.3868  val_AUC=0.4535  lr=7.29e-05  (60.6s)
+  Epoch 38/100: train_loss=0.0646  val_loss=0.4245  val_AUC=0.4360  lr=7.15e-05  (52.9s)
+  Epoch 39/100: train_loss=0.0699  val_loss=0.3763  val_AUC=0.5048  lr=7.00e-05  (57.6s)
+  Epoch 40/100: train_loss=0.0893  val_loss=0.3201  val_AUC=0.4661  lr=6.85e-05  (50.1s)
+  Early stop at epoch 40 (no improvement for 20 epochs)
+
+  Best model: epoch 20, AUC=0.5640
+  Outer-val AUC (std): 0.5640
+  Outer-val AUC (TTA): 0.5659
+
+  Fold 3 complete: best_epoch=20, outer_AUC std=0.5640  TTA=0.5659
+
+================================================================================
+  FOLD 4/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=50, pCR-=171)
+  BalancedSampler: 342 idx/epoch (171 per class)
+  Model: 3D DenseNet121 + head  (11,571,137 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1024-d
+  Device: cuda
+  Loss: ClassBalancedFocalLoss (γ=2, β=0.9999, no α weighting)
+  Epoch 1/100: train_loss=0.1733  val_loss=0.1467  val_AUC=0.5223  lr=4.00e-05  (54.4s)
+  ★ New best AUC: 0.5223 (epoch 1)
+  Epoch 2/100: train_loss=0.1572  val_loss=0.2261  val_AUC=0.4981  lr=7.00e-05  (47.6s)
+  Epoch 3/100: train_loss=0.1344  val_loss=0.2699  val_AUC=0.4806  lr=1.00e-04  (49.5s)
+  Epoch 4/100: train_loss=0.1358  val_loss=0.1660  val_AUC=0.5601  lr=1.00e-04  (46.4s)
+  ★ New best AUC: 0.5601 (epoch 4)
+  Epoch 5/100: train_loss=0.1193  val_loss=0.2916  val_AUC=0.5165  lr=9.99e-05  (59.4s)
+  Epoch 6/100: train_loss=0.1323  val_loss=0.1368  val_AUC=0.6279  lr=9.98e-05  (57.1s)
+  ★ New best AUC: 0.6279 (epoch 6)
+  Epoch 7/100: train_loss=0.1231  val_loss=0.2256  val_AUC=0.6008  lr=9.96e-05  (57.4s)
+  Epoch 8/100: train_loss=0.1217  val_loss=0.1575  val_AUC=0.5572  lr=9.94e-05  (48.9s)
+  Epoch 9/100: train_loss=0.1209  val_loss=0.2160  val_AUC=0.5262  lr=9.91e-05  (57.1s)
+  Epoch 10/100: train_loss=0.1175  val_loss=0.2636  val_AUC=0.5426  lr=9.87e-05  (58.7s)
+  Epoch 11/100: train_loss=0.1074  val_loss=0.4416  val_AUC=0.5872  lr=9.83e-05  (51.9s)
+  Epoch 12/100: train_loss=0.0948  val_loss=0.3802  val_AUC=0.4767  lr=9.79e-05  (53.5s)
+  Epoch 13/100: train_loss=0.0871  val_loss=0.2773  val_AUC=0.5029  lr=9.74e-05  (53.5s)
+  Epoch 14/100: train_loss=0.1016  val_loss=0.4945  val_AUC=0.4671  lr=9.69e-05  (60.1s)
+  Epoch 15/100: train_loss=0.1049  val_loss=0.3553  val_AUC=0.5174  lr=9.63e-05  (53.2s)
+  Epoch 16/100: train_loss=0.0994  val_loss=0.3838  val_AUC=0.4942  lr=9.57e-05  (60.4s)
+  Epoch 17/100: train_loss=0.0996  val_loss=0.2945  val_AUC=0.5368  lr=9.50e-05  (58.7s)
+  Epoch 18/100: train_loss=0.0944  val_loss=0.3981  val_AUC=0.4457  lr=9.43e-05  (66.1s)
+  Epoch 19/100: train_loss=0.0889  val_loss=0.2119  val_AUC=0.5010  lr=9.35e-05  (51.5s)
+  Epoch 20/100: train_loss=0.0791  val_loss=0.3351  val_AUC=0.4477  lr=9.27e-05  (53.6s)
+  Epoch 21/100: train_loss=0.1018  val_loss=0.4695  val_AUC=0.5562  lr=9.18e-05  (49.2s)
+  Epoch 22/100: train_loss=0.0857  val_loss=0.3222  val_AUC=0.4651  lr=9.09e-05  (55.2s)
+  Epoch 23/100: train_loss=0.0951  val_loss=0.3709  val_AUC=0.5426  lr=9.00e-05  (57.5s)
+  Epoch 24/100: train_loss=0.0918  val_loss=0.3009  val_AUC=0.4477  lr=8.90e-05  (49.1s)
+  Epoch 25/100: train_loss=0.0924  val_loss=0.5054  val_AUC=0.4981  lr=8.80e-05  (47.2s)
+  Epoch 26/100: train_loss=0.0890  val_loss=0.3606  val_AUC=0.4196  lr=8.69e-05  (51.2s)
+  Early stop at epoch 26 (no improvement for 20 epochs)
+
+  Best model: epoch 6, AUC=0.6279
+  Outer-val AUC (std): 0.6279
+  Outer-val AUC (TTA): 0.6269
+
+  Fold 4 complete: best_epoch=6, outer_AUC std=0.6279  TTA=0.6269
+
+================================================================================
+  FOLD 5/5  (train=221, val=55)
+================================================================================
+
+  Computing fold statistics from 221 train patients ...
+  Train: 221 (pCR+=49, pCR-=172)
+  BalancedSampler: 344 idx/epoch (172 per class)
+  Model: 3D DenseNet121 + head  (11,571,137 trainable params)
+  Input:  (4, Z, Y, X)  full min-crop at 1mm iso
+  Embedding: 1024-d
+  Device: cuda
+  Loss: ClassBalancedFocalLoss (γ=2, β=0.9999, no α weighting)
+  Epoch 1/100: train_loss=0.1769  val_loss=0.1521  val_AUC=0.5925  lr=4.00e-05  (53.5s)
+  ★ New best AUC: 0.5925 (epoch 1)
+  Epoch 2/100: train_loss=0.1577  val_loss=0.1534  val_AUC=0.6328  lr=7.00e-05  (42.9s)
+  ★ New best AUC: 0.6328 (epoch 2)
+  Epoch 3/100: train_loss=0.1549  val_loss=0.1377  val_AUC=0.6996  lr=1.00e-04  (42.5s)
+  ★ New best AUC: 0.6996 (epoch 3)
+  Epoch 4/100: train_loss=0.1406  val_loss=0.1788  val_AUC=0.6392  lr=1.00e-04  (48.4s)
+  Epoch 5/100: train_loss=0.1309  val_loss=0.2444  val_AUC=0.6136  lr=9.99e-05  (47.7s)
+  Epoch 6/100: train_loss=0.1191  val_loss=0.1647  val_AUC=0.5943  lr=9.98e-05  (39.2s)
+  Epoch 7/100: train_loss=0.1191  val_loss=0.1607  val_AUC=0.5733  lr=9.96e-05  (44.9s)
+  Epoch 8/100: train_loss=0.1139  val_loss=0.1595  val_AUC=0.6703  lr=9.94e-05  (47.7s)
+  Epoch 9/100: train_loss=0.1032  val_loss=0.2578  val_AUC=0.5495  lr=9.91e-05  (40.1s)
+  Epoch 10/100: train_loss=0.1145  val_loss=0.3880  val_AUC=0.5650  lr=9.87e-05  (40.1s)
+  Epoch 11/100: train_loss=0.1103  val_loss=0.2015  val_AUC=0.6484  lr=9.83e-05  (39.3s)
+  Epoch 12/100: train_loss=0.0822  val_loss=0.3303  val_AUC=0.5577  lr=9.79e-05  (44.7s)
+  Epoch 13/100: train_loss=0.1019  val_loss=0.1821  val_AUC=0.6630  lr=9.74e-05  (41.6s)
+  Epoch 14/100: train_loss=0.1100  val_loss=0.2140  val_AUC=0.5577  lr=9.69e-05  (40.4s)
+  Epoch 15/100: train_loss=0.1056  val_loss=0.2520  val_AUC=0.7189  lr=9.63e-05  (41.6s)
+  ★ New best AUC: 0.7189 (epoch 15)
+  Epoch 16/100: train_loss=0.1004  val_loss=0.2634  val_AUC=0.5201  lr=9.57e-05  (47.4s)
+  Epoch 17/100: train_loss=0.1102  val_loss=0.1849  val_AUC=0.5897  lr=9.50e-05  (47.5s)
+  Epoch 18/100: train_loss=0.0963  val_loss=0.2996  val_AUC=0.5659  lr=9.43e-05  (45.4s)
+  Epoch 19/100: train_loss=0.1014  val_loss=0.2287  val_AUC=0.6062  lr=9.35e-05  (48.1s)
+  Epoch 20/100: train_loss=0.0989  val_loss=0.2664  val_AUC=0.5623  lr=9.27e-05  (46.7s)
+  Epoch 21/100: train_loss=0.0980  val_loss=0.1836  val_AUC=0.6337  lr=9.18e-05  (49.3s)
+  Epoch 22/100: train_loss=0.0948  val_loss=0.3232  val_AUC=0.5321  lr=9.09e-05  (42.6s)
+  Epoch 23/100: train_loss=0.0823  val_loss=0.1849  val_AUC=0.6062  lr=9.00e-05  (41.2s)
+  Epoch 24/100: train_loss=0.0817  val_loss=0.2970  val_AUC=0.5458  lr=8.90e-05  (40.5s)
+  Epoch 25/100: train_loss=0.0970  val_loss=0.3720  val_AUC=0.5165  lr=8.80e-05  (43.4s)
+  Epoch 26/100: train_loss=0.0874  val_loss=0.2851  val_AUC=0.6392  lr=8.69e-05  (37.5s)
+  Epoch 27/100: train_loss=0.0885  val_loss=0.5172  val_AUC=0.5302  lr=8.58e-05  (49.2s)
+  Epoch 28/100: train_loss=0.0875  val_loss=0.2746  val_AUC=0.5595  lr=8.46e-05  (48.2s)
+  Epoch 29/100: train_loss=0.0970  val_loss=0.3586  val_AUC=0.5201  lr=8.35e-05  (40.7s)
+  Epoch 30/100: train_loss=0.0777  val_loss=0.2605  val_AUC=0.6685  lr=8.22e-05  (41.0s)
+  Epoch 31/100: train_loss=0.0857  val_loss=0.4173  val_AUC=0.4808  lr=8.10e-05  (49.1s)
+  Epoch 32/100: train_loss=0.0736  val_loss=0.4911  val_AUC=0.6071  lr=7.97e-05  (40.8s)
+  Epoch 33/100: train_loss=0.0887  val_loss=0.3006  val_AUC=0.4991  lr=7.84e-05  (38.3s)
+  Epoch 34/100: train_loss=0.0782  val_loss=0.3981  val_AUC=0.5806  lr=7.71e-05  (39.5s)
+  Epoch 35/100: train_loss=0.0822  val_loss=0.3636  val_AUC=0.4725  lr=7.57e-05  (44.8s)
+  Early stop at epoch 35 (no improvement for 20 epochs)
+
+  Best model: epoch 15, AUC=0.7189
+  Outer-val AUC (std): 0.7189
+  Outer-val AUC (TTA): 0.7701
+
+  Fold 5 complete: best_epoch=15, outer_AUC std=0.7189  TTA=0.7701
+
+================================================================================
+  CROSS-VALIDATION RESULTS  (DenseNet121Classifier — Class-Balanced)
+================================================================================
+  Fold 1: best_val=0.6261  outer_std=0.6261  outer_tta=0.6476
+  Fold 2: best_val=0.6492  outer_std=0.6492  outer_tta=0.6550
+  Fold 3: best_val=0.5640  outer_std=0.5640  outer_tta=0.5659
+  Fold 4: best_val=0.6279  outer_std=0.6279  outer_tta=0.6269
+  Fold 5: best_val=0.7189  outer_std=0.7189  outer_tta=0.7701
+
+  Mean AUC (std): 0.6372 ± 0.0498

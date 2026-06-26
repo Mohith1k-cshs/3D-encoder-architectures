@@ -1,0 +1,35 @@
+﻿config_hpc_common_resnet50.py
+config.py
+dataset_duke.py
+dataset.py
+logs
+model_50.py
+__pycache__
+run_hpc_gpu_resnet50.slurm
+trainer_v2.py
+train_hpc_gpu_resnet50.py
+training_profile.py
+ssh : ls: cannot access '/common
+/doutlab/preprocessed/ispy1': 
+No such file or directory
+At line:1 char:39
++ ... erify.txt'; ssh 
+kanthamnenm@esplhpccompbio-lv02 
+"ls -1 /common/doutla ...
++                 ~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : N 
+   otSpecified: (ls: cannot ac  
+  ce...le or directory:String   
+ ) [], RemoteException
+    + FullyQualifiedErrorId : N 
+   ativeCommandError
+ 
+ls: cannot access '/common/doutl
+ab/preprocessed/ispy2': No such 
+file or directory
+ls: cannot access '/common/doutl
+ab/preprocessed/duke': No such 
+file or directory
+EXITCODE:2

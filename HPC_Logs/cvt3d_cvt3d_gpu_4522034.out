@@ -1,0 +1,161 @@
+=== CvT3D GPU HPC Training ===
+Dataset: spy2
+Job ID: 4522034
+Node: esplhpc-cp077
+Date: Wed Jun  3 19:04:58 PDT 2026
+CUDA_VISIBLE_DEVICES=0
+
+=== GPU ===
+Wed Jun  3 19:04:59 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.15              Driver Version: 550.54.15      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:4C:00.0 Off |                    0 |
+| N/A   34C    P0             81W /  350W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== Python environment ===
+/home/kanthamnenm/.conda/envs/ml-gpu/bin/python
+Python 3.10.20
+torch 2.6.0+cu124
+cuda True
+device_count 1
+gpu NVIDIA L40S
+
+=== Installing/verifying Python dependencies ===
+monai 1.5.2
+nibabel 5.4.2
+pandas 2.3.3
+sklearn 1.7.2
+scipy 1.15.3
+timm 1.0.27
+einops 0.8.2
+torch 2.6.0+cu124 cuda True
+
+=== Starting CvT3D training ===
+  Cache: 982 .pt files in /common/doutlab/Vision3D_models/preprocessed/ispy2
+  Cache channel check passed: IN_CHANNELS=4
+  Unified training profile: /common/doutlab/Vision3D_models/shared_training_profile.json
+  Output: /common/doutlab/Vision3D_models/Swin-Transformer/outputs_hpc_gpu_cvt3d_spy2
+
+=== Training CvT3D on ISPY-2 (HPC GPU) ===
+Device: cuda
+Unified training profile: /common/doutlab/Vision3D_models/shared_training_profile.json
+Found 982 preprocessed samples
+Class distribution: pCR+=316, pCR-=666
+
+############################################################
+FOLD 1/5
+Train=785  Val=197
+Train pCR+=253  Val pCR+=63
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.106171e-01  val_loss=8.511523e-02  val_auc=0.5217
+Epoch   5/100  train_loss=8.956460e-02  val_loss=7.905323e-02  val_auc=0.5510
+Epoch  10/100  train_loss=8.519251e-02  val_loss=8.235765e-02  val_auc=0.5490
+Epoch  15/100  train_loss=8.775787e-02  val_loss=9.853243e-02  val_auc=0.5426
+Epoch  20/100  train_loss=8.400169e-02  val_loss=8.161500e-02  val_auc=0.5655
+Epoch  25/100  train_loss=8.247073e-02  val_loss=8.946174e-02  val_auc=0.5479
+Epoch  30/100  train_loss=8.263019e-02  val_loss=9.073697e-02  val_auc=0.5878
+Epoch  35/100  train_loss=7.836964e-02  val_loss=1.045018e-01  val_auc=0.5115
+Epoch  40/100  train_loss=7.841908e-02  val_loss=9.009114e-02  val_auc=0.5559
+Early stopping at epoch 44
+Fold 1 final AUC: 0.5993
+
+############################################################
+FOLD 2/5
+Train=785  Val=197
+Train pCR+=252  Val pCR+=64
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.083944e-01  val_loss=8.225866e-02  val_auc=0.6000
+Epoch   5/100  train_loss=9.180716e-02  val_loss=9.227431e-02  val_auc=0.5872
+Epoch  10/100  train_loss=8.903640e-02  val_loss=9.811200e-02  val_auc=0.5818
+Epoch  15/100  train_loss=8.497233e-02  val_loss=7.914184e-02  val_auc=0.5640
+Epoch  20/100  train_loss=8.342267e-02  val_loss=9.772193e-02  val_auc=0.5781
+Early stopping at epoch 21
+Fold 2 final AUC: 0.6000
+
+############################################################
+FOLD 3/5
+Train=786  Val=196
+Train pCR+=253  Val pCR+=63
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=9.946747e-02  val_loss=9.136838e-02  val_auc=0.4977
+Epoch   5/100  train_loss=9.057900e-02  val_loss=8.833157e-02  val_auc=0.5615
+Epoch  10/100  train_loss=9.009297e-02  val_loss=8.375767e-02  val_auc=0.5784
+Epoch  15/100  train_loss=8.552864e-02  val_loss=9.054379e-02  val_auc=0.6118
+Epoch  20/100  train_loss=8.413522e-02  val_loss=8.662134e-02  val_auc=0.5994
+Epoch  25/100  train_loss=8.250846e-02  val_loss=8.101358e-02  val_auc=0.6017
+Epoch  30/100  train_loss=8.208463e-02  val_loss=8.241864e-02  val_auc=0.5958
+Epoch  35/100  train_loss=8.295208e-02  val_loss=8.342634e-02  val_auc=0.6038
+Epoch  40/100  train_loss=7.818185e-02  val_loss=8.377262e-02  val_auc=0.6066
+Epoch  45/100  train_loss=7.628288e-02  val_loss=8.668861e-02  val_auc=0.6293
+Epoch  50/100  train_loss=7.360186e-02  val_loss=9.740837e-02  val_auc=0.5984
+Epoch  55/100  train_loss=7.226196e-02  val_loss=1.061700e-01  val_auc=0.6075
+Epoch  60/100  train_loss=6.626744e-02  val_loss=1.082128e-01  val_auc=0.6284
+Early stopping at epoch 64
+Fold 3 final AUC: 0.6537
+
+############################################################
+FOLD 4/5
+Train=786  Val=196
+Train pCR+=253  Val pCR+=63
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.068852e-01  val_loss=8.915866e-02  val_auc=0.6130
+Epoch   5/100  train_loss=9.006416e-02  val_loss=8.901292e-02  val_auc=0.6138
+Epoch  10/100  train_loss=8.595060e-02  val_loss=8.394576e-02  val_auc=0.5590
+Epoch  15/100  train_loss=8.640967e-02  val_loss=7.622295e-02  val_auc=0.6442
+Epoch  20/100  train_loss=8.590131e-02  val_loss=7.793318e-02  val_auc=0.6237
+Epoch  25/100  train_loss=8.698044e-02  val_loss=8.564104e-02  val_auc=0.5810
+Epoch  30/100  train_loss=8.439704e-02  val_loss=8.645318e-02  val_auc=0.5513
+Early stopping at epoch 33
+Fold 4 final AUC: 0.6700
+
+############################################################
+FOLD 5/5
+Train=786  Val=196
+Train pCR+=253  Val pCR+=63
+############################################################
+Model params: 8,088,385 total, 8,088,385 trainable
+Epoch   1/100  train_loss=1.072010e-01  val_loss=8.805006e-02  val_auc=0.5296
+Epoch   5/100  train_loss=9.088300e-02  val_loss=7.845011e-02  val_auc=0.6088
+Epoch  10/100  train_loss=8.706457e-02  val_loss=8.724290e-02  val_auc=0.6784
+Epoch  15/100  train_loss=8.638294e-02  val_loss=8.840257e-02  val_auc=0.6533
+Epoch  20/100  train_loss=8.669676e-02  val_loss=8.163390e-02  val_auc=0.6383
+Epoch  25/100  train_loss=8.687366e-02  val_loss=7.719203e-02  val_auc=0.6773
+Epoch  30/100  train_loss=8.376934e-02  val_loss=8.718561e-02  val_auc=0.6617
+Epoch  35/100  train_loss=8.209360e-02  val_loss=8.491111e-02  val_auc=0.6790
+Epoch  40/100  train_loss=8.219425e-02  val_loss=8.299785e-02  val_auc=0.6576
+Early stopping at epoch 43
+Fold 5 final AUC: 0.6963
+
+============================================================
+CvT3D CROSS-VALIDATION RESULTS
+============================================================
+Fold 1: AUC=0.5993 (best=0.5993)
+Fold 2: AUC=0.6000 (best=0.6000)
+Fold 3: AUC=0.6537 (best=0.6537)
+Fold 4: AUC=0.6700 (best=0.6700)
+Fold 5: AUC=0.6963 (best=0.6963)
+Mean AUC: 0.6439 ± 0.0386
+OOF AUC: 0.6394
+Bootstrap 95% CI: [0.6017, 0.6766]
+Permutation p-value: 0.0000
+Results saved to: /common/doutlab/Vision3D_models/Swin-Transformer/outputs_hpc_gpu_cvt3d_spy2/cvt3d_results.json
+=== Done: Wed Jun  3 21:37:48 PDT 2026 ===
